@@ -1,0 +1,43 @@
+# Visual Studio IDE cache
+.vs/
+
+# Build outputs
+Debug/
+x64/
+tanchishe/Debug/
+tanchishe/x64/
+
+# User-specific settings
+*.user
+*.suo
+*.wsuo
+
+# Compiled files
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.obj
+*.obj.enc
+
+# Build logs and state
+*.tlog/
+*.lastbuildstate
+*.recipe
+*.log
+
+# Precompiled headers
+*.ipch
+
+# VS database
+*.sqlite
+*.vsidx
+Browse.VC.db
+
+# Lock files
+read.lock
+
+# Runtime data
+tanchishe/leaderboard.txt
+tanchishe/scores.txt
+Debug/leaderboard.txt
